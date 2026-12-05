@@ -11,7 +11,9 @@ fullscreen = 0
 icon.filename = assets/nexus.png
 android.permissions =
 android.api = 35
-android.minapi = 23
+android.minapi = 21
+android.ndk = 25b
+android.build_tools = 35.0.0
 android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
 
