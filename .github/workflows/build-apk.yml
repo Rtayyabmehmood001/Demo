@@ -1,6 +1,7 @@
 
 name: Build NEXUS Calculator APK
-
+  "platforms;android-35"
+   "build-tools;35.0.0"
 on:
   workflow_dispatch:
   push:
