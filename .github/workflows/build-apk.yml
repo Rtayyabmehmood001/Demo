@@ -18,6 +18,9 @@ jobs:
     env:
       ANDROID_HOME: /opt/android-sdk
       ANDROID_SDK_ROOT: /opt/android-sdk
+      
+      - name: Install Android SDK package
+         run: 
 
     steps:
       - name: Checkout repository
